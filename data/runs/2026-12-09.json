@@ -1,0 +1,19 @@
+{
+  "run_time": "2026-12-09T06:05:00Z",
+  "sources": [
+    {
+      "name": "coingecko",
+      "format": "json",
+      "ok": true,
+      "count": 15,
+      "error": ""
+    },
+    {
+      "name": "yahoo",
+      "format": "json",
+      "ok": true,
+      "count": 20,
+      "error": ""
+    }
+  ]
+}
