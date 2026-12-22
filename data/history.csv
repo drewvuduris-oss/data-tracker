@@ -979,3 +979,38 @@ date,item_id,item,source,symbol,asset_class,sector,price_usd,change_pct,day_high
 2026-12-21,yahoo:V,Visa Inc.,yahoo,V,Stock,Financials,428.21,1.079,431.66,424.62,5929772433,,442.23,293.89,2026-12-18T21:00:03Z
 2026-12-21,yahoo:WMT,Walmart Inc.,yahoo,WMT,Stock,Consumer,121.78,1.382,122.77,120.375,8136187683,,135.16,102.15,2026-12-18T21:00:00Z
 2026-12-21,yahoo:XOM,ExxonMobil Holdings Corporation,yahoo,XOM,Stock,Energy,154.31,2.784,154.45,151.156,5669878529,,188.5,117.34,2026-12-18T21:04:21Z
+2026-12-22,coingecko:avalanche-2,Avalanche,coingecko,AVAX,Crypto,Smart-contract platform,5.75,-2.421,5.98,5.68,103660687,2571409353,,,2026-12-22T02:50:49Z
+2026-12-22,coingecko:binancecoin,BNB,coingecko,BNB,Crypto,Exchange token,445.31,0.0006,447.9,435.87,328859858,58561655687,,,2026-12-22T02:50:49Z
+2026-12-22,coingecko:bitcoin,Bitcoin,coingecko,BTC,Crypto,Store of value,45455,-0.685,46053,44547,22805980467,914744391938,,,2026-12-22T02:50:49Z
+2026-12-22,coingecko:bitcoin-cash,Bitcoin Cash,coingecko,BCH,Crypto,Store of value,181.33,0.079,182.72,172.41,100547772,3650820414,,,2026-12-22T02:50:49Z
+2026-12-22,coingecko:cardano,Cardano,coingecko,ADA,Crypto,Smart-contract platform,0.126368,-3.3293,0.131374,0.124088,187586294,4753362683,,,2026-12-22T02:50:49Z
+2026-12-22,coingecko:chainlink,Chainlink,coingecko,LINK,Crypto,DeFi,7.73,-0.2448,7.88,7.58,111050458,6016741974,,,2026-12-22T02:50:49Z
+2026-12-22,coingecko:dogecoin,Dogecoin,coingecko,DOGE,Crypto,Meme,0.04786408,-0.4219,0.04867639,0.04706174,290177700,7524451916,,,2026-12-22T02:50:49Z
+2026-12-22,coingecko:ethereum,Ethereum,coingecko,ETH,Crypto,Smart-contract platform,1502.99,-0.0755,1524.31,1461.87,7880876784,183855612194,,,2026-12-22T02:50:49Z
+2026-12-22,coingecko:litecoin,Litecoin,coingecko,LTC,Crypto,Store of value,42.2,-1.4823,42.92,41.25,141121933,3289470002,,,2026-12-22T02:50:49Z
+2026-12-22,coingecko:polkadot,Polkadot,coingecko,DOT,Crypto,Smart-contract platform,0.549705,-4.706,0.58093,0.543988,43963772,944294622,,,2026-12-22T02:50:49Z
+2026-12-22,coingecko:ripple,XRP,coingecko,XRP,Crypto,Payments,0.755187,-1.5421,0.772258,0.744825,949750975,48140596586,,,2026-12-22T02:50:49Z
+2026-12-22,coingecko:solana,Solana,coingecko,SOL,Crypto,Smart-contract platform,57.99,-1.4274,59.44,56.76,1841534289,34562595888,,,2026-12-22T02:50:49Z
+2026-12-22,coingecko:stellar,Stellar,coingecko,XLM,Crypto,Payments,0.111948,-2.2566,0.115198,0.110623,69309007,3999977406,,,2026-12-22T02:50:49Z
+2026-12-22,coingecko:tron,TRON,coingecko,TRX,Crypto,Smart-contract platform,0.278251,-0.4048,0.280483,0.27682,253190305,26461656326,,,2026-12-22T02:50:49Z
+2026-12-22,coingecko:uniswap,Uniswap,coingecko,UNI,Crypto,DeFi,4.34,-0.5147,4.48,4.23,168853369,2627426713,,,2026-12-22T02:50:49Z
+2026-12-22,yahoo:AAPL,Apple Inc.,yahoo,AAPL,Stock,Technology,342.01,1.258,342.59,336.11,12911677119,,360.83,243.42,2026-12-21T21:00:01Z
+2026-12-22,yahoo:AMZN,"Amazon.com, Inc.",yahoo,AMZN,Stock,Consumer,269.62,1.982,270.2,267.03,11155446614,,287.2,196,2026-12-21T21:00:01Z
+2026-12-22,yahoo:BAC,Bank of America Corporation,yahoo,BAC,Stock,Financials,46.9,0.73,47.095,46.55,1874789652,,65.23,43.55,2026-12-21T21:00:03Z
+2026-12-22,yahoo:DIA,State Street SPDR Dow Jones Ind,yahoo,DIA,ETF,Index fund,497.38,0.412,498.572,495.82,1051701057,,546.75,450.44,2026-12-21T21:00:00Z
+2026-12-22,yahoo:GOOGL,Alphabet Inc.,yahoo,GOOGL,Stock,Communication,290.16,2.715,296.69,288.48,10916038271,,408.61,259,2026-12-21T21:00:01Z
+2026-12-22,yahoo:GS,"Goldman Sachs Group, Inc. (The)",yahoo,GS,Stock,Financials,820.7,-0.27,826.09,817.215,1183209756,,1153.99,770.09,2026-12-21T21:00:02Z
+2026-12-22,yahoo:IWM,iShares Russell 2000 Index Fund,yahoo,IWM,ETF,Index fund,267.59,0.292,268.345,265.83,6269726554,,305.18,238.69,2026-12-21T21:00:00Z
+2026-12-22,yahoo:JPM,JP Morgan Chase & Co.,yahoo,JPM,Stock,Financials,305.93,0.559,306.72,303.54,2622110428,,366.5,279.1,2026-12-21T21:00:02Z
+2026-12-22,yahoo:KO,Coca-Cola Company (The),yahoo,KO,Stock,Consumer,92.78,-0.643,93.33,92.135,1358868962,,100.56,67.27,2026-12-21T21:00:02Z
+2026-12-22,yahoo:META,"Meta Platforms, Inc.",yahoo,META,Stock,Communication,722.49,1.408,735.88,721.45,10141661489,,779.82,520.26,2026-12-21T21:00:01Z
+2026-12-22,yahoo:MSFT,Microsoft Corporation,yahoo,MSFT,Stock,Technology,458.76,1.462,465.74,458.32,12573125218,,559.15,349.2,2026-12-21T21:00:01Z
+2026-12-22,yahoo:NVDA,NVIDIA Corporation,yahoo,NVDA,Stock,Technology,141.44,0.156,145.93,140.19,33174858929,,243.37,118.25,2026-12-21T21:00:00Z
+2026-12-22,yahoo:QQQ,"Invesco QQQ Trust, Series 1",yahoo,QQQ,ETF,Index fund,677.99,0.188,681.604,672.93,29244405066,,762.86,555.6,2026-12-21T21:00:01Z
+2026-12-22,yahoo:SPY,State Street SPDR S&P 500 ETF T,yahoo,SPY,ETF,Index fund,731.48,0.562,733.445,728.35,35843064953,,781.62,629.28,2026-12-21T21:00:00Z
+2026-12-22,yahoo:TLT,iShares 20+ Year Treasury Bond ,yahoo,TLT,ETF,Bond fund,79.98,-0.448,80.09,79.81,2404653566,,90.86,76.43,2026-12-21T21:00:00Z
+2026-12-22,yahoo:TSLA,"Tesla, Inc.",yahoo,TSLA,Stock,Consumer,391.54,-0.455,406.2,391.31,10478279150,,498.83,297.38,2026-12-21T21:00:01Z
+2026-12-22,yahoo:TSN,"Tyson Foods, Inc.",yahoo,TSN,Stock,Consumer,62.22,-0.416,63.66,62.105,253760723,,69.48,49.96,2026-12-21T21:00:02Z
+2026-12-22,yahoo:V,Visa Inc.,yahoo,V,Stock,Financials,432.7,1.049,433.56,426.912,2074261683,,442.23,293.89,2026-12-21T21:00:02Z
+2026-12-22,yahoo:WMT,Walmart Inc.,yahoo,WMT,Stock,Consumer,121.66,-0.099,122.19,119.6,2335038507,,135.16,102.15,2026-12-21T21:00:01Z
+2026-12-22,yahoo:XOM,ExxonMobil Holdings Corporation,yahoo,XOM,Stock,Energy,155.9,1.03,156.35,154,2095031750,,188.5,117.34,2026-12-21T21:02:54Z
